@@ -60,7 +60,7 @@ public class UpgradeManager : MonoBehaviour
 
         if (upgradeData.upgradeType == UpgradeType.PassiveProduction)
         {
-            // Reference the yet to be made productionManager script
+            productionManager.IncreaseMaterialsPerSec(upgradeData.effectValue);
         }
 
         progress.currentLevel += 1;

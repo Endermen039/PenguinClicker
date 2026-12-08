@@ -23,7 +23,7 @@ public class UpgradeTextUpdater : MonoBehaviour
 
     private void UpdateText()
     {
-        textComponent.text = $"Cost: {progress.currentCost}   Level: {progress.currentLevel}";
+        textComponent.text = $"Cost: {progress.currentCost:F1}   Level: {progress.currentLevel}";
     }
 
 }

@@ -2,15 +2,21 @@ using UnityEngine;
 
 public class ProductionManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private ResourceManager resourceManager;
+
+    public float materialsPerSec = 0.0f;
+
+    public void IncreaseMaterialsPerSec(float amount)
     {
-        
+        materialsPerSec += amount;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        if (materialsPerSec > 0.0f)
+        {
+            resourceManager.AddMaterial(materialsPerSec * Time.deltaTime);
+        }
     }
+
 }

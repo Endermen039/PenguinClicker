@@ -12,11 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ecf95ada211def4e8fbc1a6183797a7, type: 3}
   m_Name: ClickUpgrade
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  upgradeName: 
-  description: 
-  baseCost: 0
-  effectValue: 0
-  costMultiplier: 0
-  upgradeIcon: {fileID: 0}
-  isRepeatable: 0
-  maxLevel: 0
+  upgradeName: Click Upgrade
+  description: +1/Click
+  baseCost: 25
+  effectValue: 1
+  costMultiplier: 1.25
+  upgradeType: 0
+  upgradeIcon: {fileID: 4012819825712271152, guid: ea36e96748a99bd459984e4f36c4af93, type: 3}
+  isRepeatable: 1
+  maxLevel: 999
+  curLevel: 0
