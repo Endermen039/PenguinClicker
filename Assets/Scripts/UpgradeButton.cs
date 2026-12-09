@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,6 +8,8 @@ public class UpgradeButton : MonoBehaviour
     [SerializeField] private UpgradeManager upgradeManager;
     [SerializeField] private Image buttonImage;
     [SerializeField] private ResourceManager resourceManager;
+
+
 
     private UpgradeProgress progress;
 
@@ -19,6 +22,8 @@ public class UpgradeButton : MonoBehaviour
 
         ColorUtility.TryParseHtmlString("#BDFFD1", out affordableColor);
         ColorUtility.TryParseHtmlString("#5E9A70", out unaffordableColor);
+
+
     }
 
     public void OnUpgradeClick()
@@ -28,6 +33,8 @@ public class UpgradeButton : MonoBehaviour
 
     private void Update()
     {
+
+
         if (progress.currentCost <= resourceManager.totalMaterials)
         {
             buttonImage.color = affordableColor;
