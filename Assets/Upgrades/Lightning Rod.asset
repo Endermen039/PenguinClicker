@@ -15,8 +15,8 @@ MonoBehaviour:
   upgradeName: Lightning Rod
   description: 
   baseCost: 102000
-  effectValue: 155
-  costMultiplier: 1.15
+  effectValue: 172
+  costMultiplier: 1.11
   upgradeType: 1
   upgradeIcon: {fileID: -2471144844882198342, guid: ba917f712d075dc49b5bd054e4624244, type: 3}
   isRepeatable: 1

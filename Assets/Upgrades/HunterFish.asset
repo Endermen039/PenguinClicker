@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Hunter Fish
   description: 
-  baseCost: 380000
-  effectValue: 334.8
-  costMultiplier: 1.15
+  baseCost: 1650000
+  effectValue: 1960
+  costMultiplier: 1.11
   upgradeType: 1
   upgradeIcon: {fileID: 9004004920340844618, guid: 992bf13e42cb68e4ea73c5227c38cff3, type: 3}
   isRepeatable: 1

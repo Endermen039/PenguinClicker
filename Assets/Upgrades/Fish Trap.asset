@@ -15,8 +15,8 @@ MonoBehaviour:
   upgradeName: Fish Trap
   description: +6.8/sec
   baseCost: 5000
-  effectValue: 6.8
-  costMultiplier: 1.15
+  effectValue: 8
+  costMultiplier: 1.1
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

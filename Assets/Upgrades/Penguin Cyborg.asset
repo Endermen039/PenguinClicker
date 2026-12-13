@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Penguin Cyborg
   description: 
-  baseCost: 375000
-  effectValue: 320
-  costMultiplier: 1.5
+  baseCost: 800000
+  effectValue: 740.5
+  costMultiplier: 1.1
   upgradeType: 1
   upgradeIcon: {fileID: 1334629756866583344, guid: c21face40448ba0428e7428ab26579c6, type: 3}
   isRepeatable: 1

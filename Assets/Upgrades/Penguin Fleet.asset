@@ -15,8 +15,8 @@ MonoBehaviour:
   upgradeName: Penguin Fleet
   description: +30.0/fps
   baseCost: 35000
-  effectValue: 71.4
-  costMultiplier: 1.15
+  effectValue: 82.2
+  costMultiplier: 1.11
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

@@ -15,8 +15,8 @@ MonoBehaviour:
   upgradeName: 3D Printer
   description: +64.0/fps
   baseCost: 375000
-  effectValue: 334.8
-  costMultiplier: 1.15
+  effectValue: 365.5
+  costMultiplier: 1.11
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

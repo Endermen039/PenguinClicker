@@ -15,8 +15,8 @@ MonoBehaviour:
   upgradeName: Fishing Rod
   description: +1.0/Sec
   baseCost: 200
-  effectValue: 1
-  costMultiplier: 1.15
+  effectValue: 1.5
+  costMultiplier: 1.1
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1
