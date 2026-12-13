@@ -12,7 +12,14 @@ public class SpecialShopManagerScript : MonoBehaviour
     [SerializeField] private Image topHatImage;
     [SerializeField] private Button trophyButton;
     [SerializeField] private Image trophyImage;
+    [SerializeField] private DialogueManager dialogueManager;
+    [SerializeField] private GameObject specialShop;
+    [SerializeField] private AudioSource audioSource;
 
+    public void PlaySpecialSound()
+    {
+        audioSource.PlayOneShot(audioSource.clip);
+    }
     public bool PurchaseItem(SpecialShopData item)
     {
         if (resourceManager.totalMaterials < item.cost)
@@ -31,7 +38,8 @@ public class SpecialShopManagerScript : MonoBehaviour
         switch (item.itemType)
         {
             case SpecialItemType.Cosmetic:
-                Debug.Log("Cosmetic purchased: " + item.itemName);
+                PlaySpecialSound();
+                dialogueManager.StartHatDialogue();
                 topHat.SetActive(true);
                 topHatImage.enabled = false;
                 hatButton.interactable = false;
@@ -39,7 +47,9 @@ public class SpecialShopManagerScript : MonoBehaviour
                 break;
 
             case SpecialItemType.Trophy:
-                Debug.Log("Trophy purchased! Victory!");
+                PlaySpecialSound();
+                dialogueManager.StartTrophyDialogue();
+                specialShop.SetActive(false);
                 fishTrophy.SetActive(true);
                 trophyImage.enabled = false;
                 trophyButton.interactable = false;

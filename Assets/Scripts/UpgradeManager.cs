@@ -7,6 +7,7 @@ public class UpgradeManager : MonoBehaviour
     [SerializeField] private ResourceManager resourceManager;
     [SerializeField] private ProductionManager productionManager;
     [SerializeField] private List<UpgradeData> upgradeAssets;
+    [SerializeField] private AudioSource audioSource;
     private List<UpgradeProgress> upgradeProgress = new List<UpgradeProgress>();
 
     private void Awake()
@@ -62,6 +63,8 @@ public class UpgradeManager : MonoBehaviour
         {
             productionManager.IncreaseMaterialsPerSec(upgradeData.effectValue);
         }
+
+        audioSource.PlayOneShot(audioSource.clip);
 
         progress.currentLevel += 1;
 
