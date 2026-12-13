@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: 3D Printer
   description: +64.0/fps
-  baseCost: 9000
-  effectValue: 64
-  costMultiplier: 1.45
+  baseCost: 375000
+  effectValue: 334.8
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Fish Farm
   description: +12.0/sec
-  baseCost: 2200
-  effectValue: 12
-  costMultiplier: 1.25
+  baseCost: 15000
+  effectValue: 32
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

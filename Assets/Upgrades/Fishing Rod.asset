@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Fishing Rod
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Fishing Rod
-  description: +0.5/Sec
-  baseCost: 100
-  effectValue: 0.5
-  costMultiplier: 1.2
+  description: +1.0/Sec
+  baseCost: 200
+  effectValue: 1
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

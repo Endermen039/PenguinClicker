@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Penguin Fleet
   description: +30.0/fps
-  baseCost: 4500
-  effectValue: 30
-  costMultiplier: 1.35
+  baseCost: 35000
+  effectValue: 71.4
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

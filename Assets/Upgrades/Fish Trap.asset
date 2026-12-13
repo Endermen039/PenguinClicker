@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Fish Trap
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Fish Trap
-  description: +5.0/sec
-  baseCost: 1000
-  effectValue: 5
-  costMultiplier: 1.25
+  description: +6.8/sec
+  baseCost: 5000
+  effectValue: 6.8
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

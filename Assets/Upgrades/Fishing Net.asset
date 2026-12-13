@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Fishing Net
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Fishing Net
-  description: +2.0/sec
-  baseCost: 300
-  effectValue: 2
-  costMultiplier: 1.2
+  description: +2.5/sec
+  baseCost: 1000
+  effectValue: 2.5
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1

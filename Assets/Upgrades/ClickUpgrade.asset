@@ -16,7 +16,7 @@ MonoBehaviour:
   description: +1/Click
   baseCost: 25
   effectValue: 1
-  costMultiplier: 1.25
+  costMultiplier: 1.2
   upgradeType: 0
   upgradeIcon: {fileID: 4012819825712271152, guid: ea36e96748a99bd459984e4f36c4af93, type: 3}
   isRepeatable: 1

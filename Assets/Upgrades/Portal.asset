@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeName: Portal
   description: +155.0/fps
-  baseCost: 20000
-  effectValue: 155
-  costMultiplier: 1.45
+  baseCost: 1850000
+  effectValue: 1560
+  costMultiplier: 1.15
   upgradeType: 1
   upgradeIcon: {fileID: 0}
   isRepeatable: 1
